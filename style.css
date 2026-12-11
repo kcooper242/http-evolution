@@ -1,4 +1,4 @@
-/* One shared stylesheet for all six pages. */
+/* One shared stylesheet for all seven pages. */
 
 /* Element selector: establishes readable defaults for the whole site. */
 * {
@@ -475,4 +475,33 @@ tbody tr:nth-child(even) {
   .quiz-actions button {
     width: 100%;
   }
+}
+
+/* Milestone 3: keep content within the viewport and preserve table semantics. */
+main, section, article, fieldset, nav { min-width: 0; }
+main { overflow-wrap: anywhere; }
+.table-scroll { max-width: 100%; overflow-x: auto; }
+.table-scroll table { min-width: 480px; }
+.nav-list a, .button-link, .quiz-actions button { min-height: 44px; }
+.nav-list a { display: flex; align-items: center; }
+#quizForm label { min-height: 44px; }
+#quizForm fieldset { min-inline-size: 0; }
+#quizForm input[type="text"] { min-width: 0; font-size: 16px; }
+:focus-visible { outline: 3px solid #2b82b8; outline-offset: 3px; }
+/* Tablet: two columns for cards, navigation below the title. */
+@media (max-width: 1024px) {
+ .header-inner { flex-direction: column; align-items: flex-start; }
+ .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* Phone: single column content and a compact, always visible menu. */
+@media (max-width: 600px) {
+ .container { width: 94%; }
+ .header-inner nav { width: 100%; }
+ .nav-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+ .card-grid, .two-column, .concept-list { grid-template-columns: 1fr; }
+ .page-content { padding-top: 1.5rem; }
+ .hero { padding: 2rem 0; }
+ .lead { font-size: 1.05rem; }
+ .diagram { padding: .5rem; }
+ .quiz-actions { gap: .75rem; }
 }

@@ -12,7 +12,7 @@
     <a class="site-name" href="index.html">The Evolution of HTTP</a>
     <nav aria-label="Main navigation"><ul class="nav-list">
       <li><a href="index.html">Home</a></li><li><a href="basics.html">HTTP Basics</a></li>
-      <li><a class="active" href="evolution.html">Evolution</a></li><li><a href="concepts.html">Key Concepts</a></li>
+      <li><a class="active" aria-current="page" href="evolution.html">Evolution</a></li><li><a href="concepts.html">Key Concepts</a></li>
       <li><a href="references.html">References</a></li><li><a href="about.html">About</a></li>
       <li><a href="quiz.html">Quiz</a></li>
 
@@ -33,7 +33,7 @@
 
     <section class="content-section">
       <h2>Version comparison</h2>
-      <table>
+      <!-- Scroll only the table on narrow screens. --><div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable comparison table"><table>
         <thead><tr><th>Version</th><th>Major change</th><th>Why it mattered</th></tr></thead>
         <tbody>
           <tr><td>HTTP/0.9</td><td>Simple GET request and HTML response</td><td>Supported the early, small Web.</td></tr>
@@ -42,7 +42,7 @@
           <tr><td>HTTP/2</td><td>Binary framing and multiplexing</td><td>Allowed multiple streams to share one TCP connection.</td></tr>
           <tr><td>HTTP/3</td><td>QUIC transport</td><td>Reduces transport-level blocking between independent streams.</td></tr>
         </tbody>
-      </table>
+      </table></div>
     </section>
 
     <section class="content-section">
@@ -90,7 +90,8 @@
     </a>
   </p>
 </section>
-  </main>
+  <section class="content-section"><h2>Comparing the transport trade-offs</h2><p>Imagine a page loading a stylesheet, an image and a script. HTTP/1.1 can reuse a connection, but responses on a pipelined connection must remain ordered. HTTP/2 interleaves frames from separate streams, although lost TCP data can delay all streams on that connection. HTTP/3 uses independent QUIC streams, so loss on one stream does not necessarily stop the others.</p><p>HTTP/3 is not always faster: network conditions, server configuration and UDP availability matter. Browsers may fall back to HTTP/2 or HTTP/1.1. The application-level methods and status codes remain consistent across versions.</p><p>Technical sources: <a href="https://www.rfc-editor.org/rfc/rfc9112.html">HTTP/1.1</a>, <a href="https://www.rfc-editor.org/rfc/rfc9113.html">HTTP/2</a>, <a href="https://www.rfc-editor.org/rfc/rfc9114.html">HTTP/3</a>, and <a href="https://www.rfc-editor.org/rfc/rfc9000.html">QUIC</a>.</p></section>
+</main>
   <footer class="site-footer"><div class="container">
     <p>IT 3203 class project by Kennedy Cooper Jr. · Fall 2026</p>
     <p>This is a class project. Visit the <a href="https://ksuweb.github.io/IT3203/">IT 3203 course website</a>.</p>

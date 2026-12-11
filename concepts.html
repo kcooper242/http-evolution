@@ -12,7 +12,7 @@
     <a class="site-name" href="index.html">The Evolution of HTTP</a>
     <nav aria-label="Main navigation"><ul class="nav-list">
       <li><a href="index.html">Home</a></li><li><a href="basics.html">HTTP Basics</a></li>
-      <li><a href="evolution.html">Evolution</a></li><li><a class="active" href="concepts.html">Key Concepts</a></li>
+      <li><a href="evolution.html">Evolution</a></li><li><a class="active" aria-current="page" href="concepts.html">Key Concepts</a></li>
       <li><a href="references.html">References</a></li><li><a href="about.html">About</a></li>
       <li><a href="quiz.html">Quiz</a></li>
 
@@ -36,7 +36,8 @@
       <p>HTTP caching lets a browser or intermediary reuse a stored response instead of requesting the same resource again. APIs also use HTTP to exchange data, often in JSON format.</p>
       <p>These ideas connect HTTP to website speed, security, and modern applications.</p>
     </section>
-  </main>
+  <section class="content-section"><h2>Caching and request safety</h2><p>A Cache-Control header can specify how long a response stays fresh. An ETag identifies a version of a resource; a browser can send If-None-Match to validate its cached copy. A 304 response avoids transferring the full body again.</p><p>GET is intended to retrieve data without changing server state. PUT and DELETE are idempotent in their intended effect, while POST is not necessarily idempotent. This distinction matters when a client retries a request after a network failure. See <a href="https://www.rfc-editor.org/rfc/rfc9110.html">RFC 9110</a> and <a href="https://www.rfc-editor.org/rfc/rfc9111.html">RFC 9111</a>.</p></section>
+</main>
   <footer class="site-footer"><div class="container">
     <p>IT 3203 class project by Kennedy Cooper Jr. · Fall 2026</p>
     <p>This is a class project. Visit the <a href="https://ksuweb.github.io/IT3203/">IT 3203 course website</a>.</p>

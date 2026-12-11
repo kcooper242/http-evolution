@@ -13,7 +13,7 @@
       <a class="site-name" href="index.html">The Evolution of HTTP</a>
       <nav aria-label="Main navigation">
         <ul class="nav-list">
-          <li><a class="active" href="index.html">Home</a></li>
+          <li><a class="active" aria-current="page" href="index.html">Home</a></li>
           <li><a href="basics.html">HTTP Basics</a></li>
           <li><a href="evolution.html">Evolution</a></li>
           <li><a href="concepts.html">Key Concepts</a></li>
@@ -75,7 +75,7 @@
 
     <section class="content-section">
       <h2>Table of contents</h2>
-      <table>
+      <!-- Scroll only the table on narrow screens. --><div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable comparison table"><table>
         <thead><tr><th>Page</th><th>Topic</th><th>What it covers</th></tr></thead>
         <tbody>
           <tr><td>1</td><td><a href="index.html">Home</a></td><td>Overview and page directory</td></tr>
@@ -85,7 +85,7 @@
           <tr><td>5</td><td><a href="references.html">References</a></td><td>Research sources and learning resources</td></tr>
           <tr><td>6</td><td><a href="about.html">About</a></td><td>Student and project information</td></tr>
         </tbody>
-      </table>
+      </table></div>
     </section>
   </main>
 

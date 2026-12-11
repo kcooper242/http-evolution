@@ -11,7 +11,7 @@
   <header class="site-header"><div class="container header-inner">
     <a class="site-name" href="index.html">The Evolution of HTTP</a>
     <nav aria-label="Main navigation"><ul class="nav-list">
-      <li><a href="index.html">Home</a></li><li><a class="active" href="basics.html">HTTP Basics</a></li>
+      <li><a href="index.html">Home</a></li><li><a class="active" aria-current="page" href="basics.html">HTTP Basics</a></li>
       <li><a href="evolution.html">Evolution</a></li><li><a href="concepts.html">Key Concepts</a></li>
       <li><a href="references.html">References</a></li>
       <li><a href="about.html">About</a></li>
@@ -43,7 +43,7 @@
 
     <section class="content-section">
       <h2>Common HTTP methods</h2>
-      <table>
+      <!-- Scroll only the table on narrow screens. --><div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable comparison table"><table>
         <thead><tr><th>Method</th><th>Common purpose</th></tr></thead>
         <tbody>
           <tr><td>GET</td><td>Retrieve a resource.</td></tr>
@@ -53,7 +53,7 @@
           <tr><td>DELETE</td><td>Ask the server to delete a resource.</td></tr>
           <tr><td>HEAD</td><td>Request headers similar to GET, without the response body.</td></tr>
         </tbody>
-      </table>
+      </table></div>
     </section>
 
     <section class="content-section">
@@ -67,7 +67,8 @@
         <li><strong>500 Internal Server Error:</strong> the server encountered an unexpected problem.</li>
       </ul>
     </section>
-  </main>
+  <section class="content-section"><h2>Example: loading a web page</h2><p>When a browser requests a page, it sends a GET request with a target and headers. The server may return 200 OK with HTML, or 304 Not Modified if a cached copy is still valid. The browser then requests additional resources such as CSS and images.</p><p>HTTPS protects HTTP messages in transit using encryption and authentication. It does not change the meaning of GET or the status codes. See <a href="https://www.rfc-editor.org/rfc/rfc9110.html">RFC 9110</a> for the shared semantics.</p></section>
+</main>
   <footer class="site-footer"><div class="container">
     <p>IT 3203 class project by Kennedy Cooper Jr. · Fall 2026</p>
     <p>This is a class project. Visit the <a href="https://ksuweb.github.io/IT3203/">IT 3203 course website</a>.</p>
